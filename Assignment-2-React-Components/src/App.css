@@ -1,0 +1,310 @@
+
+/* Main Application */
+
+.app {
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Header */
+
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 5%;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.header h1 {
+    font-size: 25px;
+}
+
+.header nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header nav a:hover {
+    color: #93c5fd;
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    text-align: center;
+    padding: 55px 15px;
+    background: #eff6ff;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.welcome-section h2 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #64748b;
+}
+
+/* Common Sections */
+
+.section {
+    padding: 45px 0;
+}
+
+.section-title {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 30px;
+    font-size: 27px;
+}
+
+/* Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-category {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Buttons */
+
+.custom-button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.custom-button:hover {
+    background: #1d4ed8;
+}
+
+/* Counter */
+
+.counter-section {
+    text-align: center;
+    background: #eff6ff;
+    border-radius: 12px;
+    padding: 35px 15px;
+}
+
+.counter {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #334155;
+}
+
+.counter strong {
+    color: #2563eb;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Form */
+
+.user-form {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.user-form h2 {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+}
+
+/* User List */
+
+.user-list {
+    max-width: 650px;
+    margin: auto;
+}
+
+.user-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+.user-card h3 {
+    color: #172554;
+}
+
+.user-card p {
+    color: #64748b;
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+
+.footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+    }
+
+    .header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .header h1 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .header nav {
+        gap: 12px;
+    }
+
+    .header nav a {
+        font-size: 14px;
+    }
+
+    .welcome-section h2 {
+        font-size: 23px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .user-form {
+        padding: 20px;
+    }
+
+    .user-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+}

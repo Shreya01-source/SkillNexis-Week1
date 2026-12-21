@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "category": "React",
+    "author": "John Smith",
+    "date": "December 10, 2026",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+    "description": "Learn the fundamentals of React, components, props and state to build modern interactive web applications."
+  },
+  {
+    "id": 2,
+    "title": "Understanding JavaScript Basics",
+    "category": "JavaScript",
+    "author": "Sarah Wilson",
+    "date": "December 12, 2026",
+    "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800",
+    "description": "Explore variables, functions, arrays and objects that form the foundation of JavaScript programming."
+  },
+  {
+    "id": 3,
+    "title": "A Beginner's Guide to HTML and CSS",
+    "category": "Web Development",
+    "author": "David Lee",
+    "date": "December 14, 2026",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+    "description": "Discover how HTML structures web pages and CSS transforms them into beautiful responsive designs."
+  },
+  {
+    "id": 4,
+    "title": "Introduction to Node.js",
+    "category": "Node.js",
+    "author": "Emily Brown",
+    "date": "December 16, 2026",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800",
+    "description": "Understand how Node.js allows developers to run JavaScript outside the browser and create backend applications."
+  },
+  {
+    "id": 5,
+    "title": "Building Responsive Websites",
+    "category": "Web Development",
+    "author": "Michael Clark",
+    "date": "December 18, 2026",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800",
+    "description": "Learn responsive design techniques using CSS Grid, Flexbox and media queries."
+  },
+  {
+    "id": 6,
+    "title": "React Hooks Explained",
+    "category": "React",
+    "author": "Sophia Taylor",
+    "date": "December 20, 2026",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+    "description": "Learn how useState and useEffect make it easier to manage state and side effects in React."
+  }
+]
